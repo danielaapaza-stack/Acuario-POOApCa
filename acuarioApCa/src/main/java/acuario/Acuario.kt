@@ -39,3 +39,11 @@ class TanqueTorre(override var alto: Int, var diametro: Int) :
     override var agua = volumen * 0.8
     override val forma = "cilindro"
 }
+
+fun construirAcuario() {
+    val miAcuario = Acuario(ancho = 25, largo = 50, alto = 40)
+    miAcuario.imprimirTamano()
+
+    val miTorre = TanqueTorre(diametro = 25, alto = 40)
+    miTorre.imprimirTamano()
+}

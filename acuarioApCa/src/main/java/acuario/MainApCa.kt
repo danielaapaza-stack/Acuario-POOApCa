@@ -1,18 +1,24 @@
 package acuario
 
-fun crearPeces() {
-    val tiburon = Tiburon()
-    val pezPayaso = PezPayaso()
-
-    println("El tiburón es de color: ${tiburon.color}")
-    tiburon.comer()
-
-    println("El pez payaso es de color: ${pezPayaso.color}")
-    pezPayaso.comer()
-}
-
 fun main() {
-    // Aquí puedes llamar también a construirAcuario() si lo deseas
+    println("\n==========================================")
+    println("   EJERCICIO: CLASES Y HERENCIA (ACUARIO)")
+    println("==========================================")
+    construirAcuario()
+
+    println("\n==========================================")
+    println("   EJERCICIO 1 Y 2: ABSTRACTAS E INTERFACES")
+    println("==========================================")
     crearPeces()
+
+    println("\n==========================================")
+    println("   EJERCICIO 3: EJEMPLO PROPIO (ZOOLOGICO)")
+    println("==========================================")
+    probarZoologico()
+
+    println("\n==========================================")
+    println("   EJERCICIO 4: CODELAB (SMART HOME)")
+    println("==========================================")
     probarSmartHome()
+    println("\n==========================================")
 }

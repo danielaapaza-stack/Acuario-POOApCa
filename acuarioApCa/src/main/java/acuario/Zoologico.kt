@@ -27,7 +27,7 @@ class Loro : Animal(), AccionAnimal {
 }
 
 // 4. Función principal de consola
-fun main() {
+fun probarZoologico() {
     val leon = Leon()
     val loro = Loro()
 
